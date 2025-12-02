@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Use of Technology With Digital Safety</title>
+    <link rel="stylesheet" href="jini.css" />
+</head>
+<body>
+     <style>
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing:content-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f4f8ff;
+            color: #333;
+        }
+
+        /* HEADER / HERO SECTION */
+        .hero {
+            background: linear-gradient(135deg, #007bff, #00c6ff);
+            color: white;
+            padding: 150px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 750;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-top: 20px;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 75px 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #007bff;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        .features, .tips {
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: rgb(255, 255, 255);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #004b8e;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #003b73;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            margin-top: 40px;
+        }
+        /* ANIMATION KEYFRAMES */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* INITIAL STATE FOR ANIMATED ELEMENTS */
+.animate {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease-out;
+}
+
+/* ACTIVE STATE TO TRIGGER ANIMATION */
+.animate.active {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeInUp 0.8s forwards;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+<nav class="navbar">
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#safety">Digital Safety</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#threats">Online Threats</a></li>
+    </ul>
+</nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Smart Use of Technology</h1>
+        <p>Promoting awareness and best practices for safe digital living.</p>
+    </div>
+
+    <!-- FEATURES SECTION -->
+    <section>
+        <h2>Why Smart Use of Technology Matters</h2>
+
+        <div class="features">
+            <div class="card">
+                <h3>Boost Productivity</h3>
+                <p>Use digital tools efficiently to manage tasks, learning, and communication.</p>
+            </div>
+
+            <div class="card">
+                <h3>Stay Connected</h3>
+                <p>Technology helps build connections, share ideas, and collaborate globally.</p>
+            </div>
+
+            <div class="card">
+                <h3>Enhance Learning</h3>
+                <p>Access information anytime, anywhere through smart digital platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIGITAL SAFETY SECTION -->
+    <section>
+        <h2>Digital Safety Tips</h2>
+
+        <div class="tips">
+            <div class="card">
+                <h3>Use Strong Passwords</h3>
+                <p>Create unique, complex passwords and update them regularly.</p>
+            </div>
+
+            <div class="card">
+                <h3>Enable Two-Factor Authentication</h3>
+                <p>Add an extra layer of protection to your online accounts.</p>
+            </div>
+
+            <div class="card">
+                <h3>Think Before You Click</h3>
+                <p>Avoid suspicious links, messages, and unknown downloads.</p>
+            </div>
+
+            <div class="card">
+                <h3>Protect Personal Information</h3>
+                <p>Share only necessary details online and adjust privacy settings.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+    <h2>About Smart Use of Technology</h2>
+    <p style="text-align:center; max-width:800px; margin:auto; font-size:1.1rem;">
+        Smart use of technology means using digital tools wisely, efficiently, and responsibly. 
+        In today’s world, technology plays a major role in education, communication, healthcare, 
+        and entertainment. By understanding its benefits and risks, we can create a safe and 
+        productive digital environment for everyone.
+    </p>
+</section>
+<section>
+    <h2>Benefits of Using Technology Smartly</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Improved Communication</h3>
+            <p>Instant messaging, video calls, and social media help us stay connected with the world.</p>
+        </div>
+
+        <div class="card">
+            <h3>Better Learning</h3>
+            <p>Online resources, digital classrooms, and smart devices support modern education.</p>
+        </div>
+
+        <div class="card">
+            <h3>Time Saving</h3>
+            <p>Technology automates tasks and helps manage schedules more effectively.</p>
+        </div>
+
+        <div class="card">
+            <h3>Innovation & Creativity</h3>
+            <p>Digital tools allow students and professionals to explore creative ideas easily.</p>
+        </div>
+    </div>
+</section>
+<section>
+    <h2>Common Online Threats</h2>
+    <div class="tips">
+        <div class="card">
+            <h3>Phishing Attacks</h3>
+            <p>Fake emails or messages that try to steal your passwords or personal data.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cyberbullying</h3>
+            <p>Harassment or harmful behavior over digital platforms.</p>
+        </div>
+
+        <div class="card">
+            <h3>Malware & Viruses</h3>
+            <p>Malicious software that can damage devices or steal information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Theft</h3>
+            <p>Hackers trying to access your private files or identity information.</p>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Smart Tech Safety | Learn. Use. Stay Secure.
+    </footer>
+    <script>
+const animateElements = document.querySelectorAll('.animate');
+
+function checkAnimation() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animateElements.forEach(el => {
+        const elementTop = el.getBoundingClientRect().top;
+
+        if (elementTop < triggerBottom) {
+            el.classList.add('active');
+        }
+    });
+}
+
+window.addEventListener('scroll', checkAnimation);
+window.addEventListener('load', checkAnimation);
+</script>
+
+
+</body>
+</html>
+
+
+ 

@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Tech & Digital Safety</title>
+
+  <!-- PRODUCTION-LEVEL CSS WITH ADVANCED UI, ANIMATIONS & GRID LAYOUT -->
+  <style>
+    html {
+    scroll-behavior: smooth;
+    }
+
+    :root{
+      --bg:#0B1120;
+      --fg:#E5EAF5;
+      --muted:#9CA3AF;
+      --card:#111827;
+      --accent:#3B82F6;
+      --accent2:#8B5CF6;
+      --radius:16px;
+      --radius2:24px;
+      --shadow:0 8px 40px rgba(0,0,0,0.45);
+      --maxw:1300px;
+      --blur:blur(18px);
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      background:radial-gradient(circle at top left,rgba(59,130,246,0.15),transparent 50%),
+                 radial-gradient(circle at bottom right,rgba(139,92,246,0.18),transparent 50%),
+                 var(--bg);
+      font-family:Poppins,Inter,system-ui;
+      color:var(--fg);
+      min-height:100vh;
+    }
+
+    header{
+      width:100%;
+      position:sticky;
+      top:0;
+      backdrop-filter:var(--blur);
+      background:rgba(11,17,32,0.56);
+      padding:18px 38px;
+      z-index:50;
+      box-shadow:0 2px 20px rgba(0,0,0,0.3);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:26px;
+      font-weight:700;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    /* =========================
+   Animated Navbar Upgrade
+========================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: rgba(11,17,32,0.55);
+    backdrop-filter: blur(14px);
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 34px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 15px;
+    position: relative;
+    padding: 6px 0;
+    transition: 0.3s ease;
+}
+
+/* Underline Animation */
+.nav-menu li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 2px;
+    width: 0;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transition: 0.35s ease;
+}
+
+.nav-menu li a:hover::after {
+    width: 100%;
+}
+
+/* Glow Hover */
+.nav-menu li a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px var(--accent);
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 26px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 4px;
+    transition: 0.4s;
+}
+
+/* Mobile */
+@media (max-width: 840px) {
+    .nav-menu {
+        position: absolute;
+        right: 40px;
+        top: 75px;
+        background: rgba(11,17,32,0.92);
+        flex-direction: column;
+        padding: 22px 28px;
+        border-radius: 14px;
+        display: none;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-menu.active {
+        display: flex;
+        animation: fadeIn 0.35s ease;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+    /* HERO */
+    .hero{
+      max-width:var(--maxw);
+      margin:90px auto 40px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+      padding:0 30px;
+    }
+    .hero h1{
+      font-size:52px;
+      line-height:1.1;
+      font-weight:700;
+    }
+
+    .hero p{color:var(--muted);font-size:18px;margin:16px 0 28px}
+    
+    .hero-img{
+        display: flex;
+        
+    }
+    .hero-img img{
+        transform: scale(0.999);
+        border-radius:var(--radius2);
+    }
+    .btn{
+      padding:14px 22px;
+      font-size:15px;
+      font-weight:600;
+      border-radius:var(--radius);
+      border:none;
+      cursor:pointer;
+      transition:0.3s;
+    }
+    .btn.primary{
+      background:linear-gradient(90deg,var(--accent),var(--accent2));color:white;
+      box-shadow:0 6px 26px rgba(59,130,246,0.3);
+    }
+    .btn.primary:hover{opacity:.9}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.12);color:var(--fg)}
+    .btn.ghost:hover{background:rgba(255,255,255,0.04)}
+
+    .hero-img{
+      height:380px;
+      background:linear-gradient(135deg,rgba(59,130,246,0.3),rgba(139,92,246,0.25));
+      border-radius:var(--radius2);
+      backdrop-filter:blur(12px);
+      box-shadow:var(--shadow);
+    }
+
+    /* FEATURES SECTION */
+    .section{
+      max-width:var(--maxw);
+      margin:60px auto;
+      padding:0 30px;
+    }
+    .section h2{text-align:center;font-size:38px;margin-bottom:20px}
+    .section p{text-align:center;color:var(--muted);margin-bottom:40px}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:26px;
+    }
+    .card{
+      background:rgba(255,255,255,0.03);
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow:var(--shadow);
+      transition:0.3s;
+    }
+    .card:hover{transform:translateY(-6px);background:rgba(255,255,255,0.06)}
+    .card h3{margin-bottom:10px;font-size:20px}
+    .card p{color:var(--muted);font-size:14px}
+
+    /* FULL-WIDTH IMAGE STRIP */
+    .strip{
+      margin:60px 0;
+      background:url('https://images.unsplash.com/photo-1556155092-8707de31f9c4?auto=format&fit=crop&w=1200&q=60') center/cover;
+      height:240px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:32px;
+      font-weight:600;
+      text-shadow:0 3px 18px black;
+    }
+
+    /* LEARNING SECTION */
+    .learn{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      margin-top:40px;
+    }
+    .learn-box{
+      background:rgba(255,255,255,0.04);
+      padding:24px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+    .learn-box h3{font-size:22px;margin-bottom:10px}
+
+    /* FOOTER */
+    footer{
+      margin-top:80px;
+      padding:40px 30px;
+      background:rgba(255,255,255,0.03);
+      text-align:center;
+      color:var(--muted);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .learn{grid-template-columns:1fr}
+    }
+    @media(max-width:620px){
+      .grid{grid-template-columns:1fr}
+      .hero h1{font-size:38px}
+    }
+    .glow {
+    border: 2px solid #00eaff;
+    box-shadow: 0 0 12px #00eaff, 0 0 25px #00eaff70;
+    transition: 0.3s ease;  
+    }
+
+    .glow:hover {
+    box-shadow: 0 0 20px #00eaff, 0 0 35px #00eaff90;
+    }
+
+    .glowcard{
+        border: 1px solid rgb(134, 251, 255);
+        box-shadow: 0 0 12px rgb(24, 143, 255), 0 0 25px rgba(24, 143, 255, 0.657);
+        transition: 0.3s ease; 
+    }
+
+    .glowcard:hover{
+        box-shadow: 0 0 20px #00eaff, 0 0 35px #00eaff90;
+    }
+    .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;  
+    }
+
+    .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    }
+
+
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">SmartTech Safety</div>
+
+  <ul class="nav-menu">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#learn">Learn</a></li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div>
+    <h1>Use Technology Smarter, Safer, and Without Fear.</h1>
+    <p>Learn practical digital safety skills, secure-device habits, and privacy-first thinking designed for modern internet users.</p>
+    <button class="btn primary">Get Started</button>
+    <button class="btn ghost">Explore More</button>
+  </div>
+  <div class="hero-img glow"><img src="https://blog.zonealarm.com/wp-content/uploads/2024/06/blog_internet_safety_month_2024.jpg" alt=""></div>
+</section>
+
+<section class="section" id="features">
+  <h2>Core Principles of Digital Safety</h2>
+  <p>Master the foundations that protect your identity, devices, and data.</p>
+
+  <div class="grid">
+    <div class="card glowcard reveal"><h3>Strong Passwords</h3><p>Use a password manager to generate unbreakable passwords.</p></div>
+    <div class="card glowcard reveal"><h3>Multi-Factor Authentication</h3><p>Add an extra layer of protection to all major accounts.</p></div>
+    <div class="card glowcard reveal"><h3>Safe Browsing</h3><p>Identify scams, unsafe sites, trackers, and malicious pop-ups.</p></div>
+    <div class="card glowcard reveal"><h3>Device Security</h3><p>Understand OS updates, encryption, and secure app settings.</p></div>
+    <div class="card glowcard reveal"><h3>Privacy Hygiene</h3><p>Minimize tracking & avoid oversharing online.</p></div>
+    <div class="card glowcard reveal"><h3>Backup & Recovery</h3><p>Prepare for data loss with encrypted cloud & offline backups.</p></div>
+  </div>
+</section>
+
+<div class="strip">Smart Use of Technology Begins with Awareness</div>
+
+<section class="section" id="learn">
+  <h2>Learn Step-by-Step</h2>
+  <p>Follow simple structured lessons that build real-world safety skills.</p>
+
+  <div class="learn">
+    <div class="learn-box glowcard reveal"><h3>Set Up a Password Manager</h3><p>Full guide to creating, importing, and organizing secure credentials.</p></div>
+    <div class="learn-box glowcard reveal"><h3>Enable MFA Everywhere</h3><p>Learn the difference between SMS, app-based, and hardware keys.</p></div>
+    <div class="learn-box glowcard reveal"><h3>Browser Privacy Setup</h3><p>Configure Chrome, Firefox, Edge for maximum privacy.</p></div>
+    <div class="learn-box glowcard reveal"><h3>Phone Safety Checklist</h3><p>Secure Android/iOS settings that prevent data leaks.</p></div>
+  </div>
+</section>
+
+<footer id="contact">
+  © 2025 SmartTech Safety • Built with HTML and CSS • Fully responsive
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const elements = document.querySelectorAll(".reveal");
+
+    const revealOnScroll = () => {
+        const windowHeight = window.innerHeight;
+        elements.forEach(el => {
+            const position = el.getBoundingClientRect().top;
+            if (position < windowHeight - 100) {
+                el.classList.add("active");
+            }
+        });
+    };
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+    });
+    const hamburger = document.querySelector(".hamburger");
+    const navMenu = document.querySelector(".nav-menu");
+
+    hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+    });
+</script>
+
+</body>
+</html>

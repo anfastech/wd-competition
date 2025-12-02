@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Primary Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Digital Guardian - Smart Use of Technology with Digital Safety. A minimalist, bold exploration of digital security through clean design and interactivity.">
+    <meta name="keywords" content="digital safety, cybersecurity, technology, security, privacy, digital protection, online safety, cyber awareness">
+    <meta name="author" content="Digital Guardian">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://digitalguardian.com/">
+    <meta property="og:title" content="Digital Guardian | Smart Use of Technology with Digital Safety">
+    <meta property="og:description" content="A minimalist, bold exploration of digital security through clean design and interactivity.">
+    <meta property="og:image" content="https://digitalguardian.com/og-image.jpg">
+    <meta property="og:site_name" content="Digital Guardian">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://digitalguardian.com/">
+    <meta name="twitter:title" content="Digital Guardian | Smart Use of Technology with Digital Safety">
+    <meta name="twitter:description" content="A minimalist, bold exploration of digital security through clean design and interactivity.">
+    <meta name="twitter:image" content="https://digitalguardian.com/twitter-image.jpg">
+    <meta name="twitter:creator" content="@digitalguardian">
+    
+    <!-- Theme & App -->
+    <meta name="theme-color" content="#000000">
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Digital Guardian">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    
+    <!-- Google Fonts - Inter with multiple weights -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Title -->
+    <title>Digital Guardian | Smart Use of Technology with Digital Safety</title>
+    
+    <!-- Lucide Icons - Defer for performance -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">SMART USE OF</span> <br />
+                    <span class="title-line"><span class="highlight">TECHNOLOGY</span> WITH</span> <br />
+                    <span class="title-line">DIGITAL <span class="highlight">SAFETY</span></span>
+                </h1>
+                <p class="hero-subtitle">Securing the digital frontier through innovation and awareness</p>
+                <div class="cta-buttons">
+                    <a href="#explore" class="btn btn-primary">Explore Security</a>
+                    <a href="#learn" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="shield-icon">
+                    <i data-lucide="shield-check" class="shield-check-icon"></i>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Header Navigation -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <div class="logo">
+                    <i data-lucide="shield" class="logo-icon"></i>
+                    <span class="logo-text">Digital Guardian</span>
+                </div>
+                <div class="nav-box">
+                    <ul class="nav-menu" role="menubar">
+                        <li role="none"><a href="#home" role="menuitem" aria-label="Go to home section">Home</a></li>
+                        <li role="none"><a href="#pillars" role="menuitem" aria-label="Go to safety pillars section">Safety Pillars</a></li>
+                        <li role="none"><a href="#quiz" role="menuitem" aria-label="Go to quiz section">Quiz</a></li>
+                        <li role="none"><a href="#stats" role="menuitem" aria-label="Go to statistics section">Stats</a></li>
+                    </ul>
+                </div>
+                <div class="mail-icon" aria-label="Contact">
+                    <i data-lucide="mail"></i>
+                </div>
+                <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Safety Score Progress Tracker -->
+    <section id="progress" class="progress-section" aria-labelledby="progress-title">
+        <div class="container">
+            <h2 id="progress-title" class="section-title">Your Digital Safety Score</h2>
+            <div class="progress-card glass-card">
+                <div class="score-display">
+                    <span class="score-number" id="safety-score">0</span>
+                    <span class="score-label">/ 100</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="achievements" id="achievements">
+                    <div class="achievement-badge locked" data-badge="password">
+                        <i data-lucide="key"></i>
+                        <span>Password Master</span>
+                    </div>
+                    <div class="achievement-badge locked" data-badge="2fa">
+                        <i data-lucide="shield-check"></i>
+                        <span>2FA Enabled</span>
+                    </div>
+                    <div class="achievement-badge locked" data-badge="privacy">
+                        <i data-lucide="eye-off"></i>
+                        <span>Privacy Pro</span>
+                    </div>
+                    <div class="achievement-badge locked" data-badge="browsing">
+                        <i data-lucide="globe"></i>
+                        <span>Safe Browser</span>
+                    </div>
+                    <div class="achievement-badge locked" data-badge="backup">
+                        <i data-lucide="cloud"></i>
+                        <span>Backup Hero</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Five Safety Pillars Section -->
+    <section id="pillars" class="pillars-section" aria-labelledby="pillars-title">
+        <div class="container">
+            <h2 id="pillars-title" class="section-title">The Five Pillars of Digital Safety</h2>
+            <div class="pillars-grid">
+                <!-- Pillar 1: Password Security -->
+                <article class="pillar-card glass-card" data-pillar="password">
+                    <div class="pillar-icon">
+                        <i data-lucide="key" class="icon-svg"></i>
+                    </div>
+                    <h3 class="pillar-title">Password Security</h3>
+                    <p class="pillar-description">Create strong, unique passwords to protect your accounts from unauthorized access.</p>
+                    <div class="password-checker">
+                        <input type="password" id="password-input" class="password-input" placeholder="Test your password strength" aria-label="Password strength tester">
+                        <div class="strength-meter">
+                            <div class="strength-bar" id="strength-bar"></div>
+                        </div>
+                        <div class="strength-label" id="strength-label">Enter a password to check strength</div>
+                        <ul class="password-requirements" id="password-requirements">
+                            <li data-requirement="length">At least 8 characters</li>
+                            <li data-requirement="uppercase">One uppercase letter</li>
+                            <li data-requirement="lowercase">One lowercase letter</li>
+                            <li data-requirement="number">One number</li>
+                            <li data-requirement="special">One special character</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Pillar 2: Two-Factor Authentication -->
+                <article class="pillar-card glass-card" data-pillar="2fa">
+                    <div class="pillar-icon">
+                        <i data-lucide="shield-check" class="icon-svg"></i>
+                    </div>
+                    <h3 class="pillar-title">Two-Factor Authentication</h3>
+                    <p class="pillar-description">Add an extra layer of security with 2FA to keep your accounts safe even if passwords are compromised.</p>
+                    <div class="twofa-toggle-container">
+                        <div class="toggle-wrapper">
+                            <input type="checkbox" id="2fa-toggle" class="toggle-input" aria-label="Enable two-factor authentication">
+                            <label for="2fa-toggle" class="toggle-label">
+                                <span class="toggle-slider"></span>
+                                <span class="toggle-text">Enable 2FA</span>
+                            </label>
+                        </div>
+                        <div class="twofa-visual" id="twofa-visual">
+                            <div class="twofa-phone">
+                                <div class="twofa-code" id="twofa-code">------</div>
+                                <div class="twofa-timer">
+                                    <div class="timer-bar" id="timer-bar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pillar 3: Privacy Control -->
+                <article class="pillar-card glass-card" data-pillar="privacy">
+                    <div class="pillar-icon">
+                        <i data-lucide="eye-off" class="icon-svg"></i>
+                    </div>
+                    <h3 class="pillar-title">Privacy Control</h3>
+                    <p class="pillar-description">Manage your app permissions and control what data you share to protect your privacy.</p>
+                    <div class="privacy-dashboard">
+                        <div class="permission-item">
+                            <span class="permission-name">Location Access</span>
+                            <button class="permission-toggle" data-permission="location" aria-label="Toggle location permission">
+                                <span class="toggle-switch"></span>
+                            </button>
+                        </div>
+                        <div class="permission-item">
+                            <span class="permission-name">Camera Access</span>
+                            <button class="permission-toggle" data-permission="camera" aria-label="Toggle camera permission">
+                                <span class="toggle-switch"></span>
+                            </button>
+                        </div>
+                        <div class="permission-item">
+                            <span class="permission-name">Microphone Access</span>
+                            <button class="permission-toggle" data-permission="microphone" aria-label="Toggle microphone permission">
+                                <span class="toggle-switch"></span>
+                            </button>
+                        </div>
+                        <div class="permission-item">
+                            <span class="permission-name">Data Sharing</span>
+                            <button class="permission-toggle" data-permission="data" aria-label="Toggle data sharing permission">
+                                <span class="toggle-switch"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="privacy-status" id="privacy-status">All permissions controlled</div>
+                </article>
+
+                <!-- Pillar 4: Safe Browsing -->
+                <article class="pillar-card glass-card" data-pillar="browsing">
+                    <div class="pillar-icon">
+                        <i data-lucide="globe" class="icon-svg"></i>
+                    </div>
+                    <h3 class="pillar-title">Safe Browsing</h3>
+                    <p class="pillar-description">Identify and avoid phishing attempts and malicious websites to browse safely online.</p>
+                    <div class="phishing-detector">
+                        <input type="text" id="url-input" class="url-input" placeholder="Enter URL to check (e.g., example.com)" aria-label="URL safety checker">
+                        <button class="check-button" id="check-url-btn" aria-label="Check URL safety">Check URL</button>
+                        <div class="detection-result" id="detection-result">
+                            <div class="result-icon"></div>
+                            <div class="result-text">Enter a URL to check its safety</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pillar 5: Data Backup -->
+                <article class="pillar-card glass-card" data-pillar="backup">
+                    <div class="pillar-icon">
+                        <i data-lucide="cloud" class="icon-svg"></i>
+                    </div>
+                    <h3 class="pillar-title">Data Backup</h3>
+                    <p class="pillar-description">Regularly backup your important data to the cloud to prevent data loss from device failures or cyber attacks.</p>
+                    <div class="backup-visualization">
+                        <div class="backup-progress">
+                            <div class="backup-icon-container">
+                                <i data-lucide="cloud" class="backup-icon"></i>
+                            </div>
+                            <div class="backup-status">
+                                <span class="backup-percentage" id="backup-percentage">0%</span>
+                                <span class="backup-label">Backed Up</span>
+                            </div>
+                        </div>
+                        <button class="backup-button" id="backup-button" aria-label="Start backup process">
+                            <span>Start Backup</span>
+                        </button>
+                        <div class="backup-files" id="backup-files">
+                            <div class="backup-file" data-file="documents">
+                                <span class="file-name">Documents</span>
+                                <span class="file-status">Pending</span>
+                            </div>
+                            <div class="backup-file" data-file="photos">
+                                <span class="file-name">Photos</span>
+                                <span class="file-status">Pending</span>
+                            </div>
+                            <div class="backup-file" data-file="videos">
+                                <span class="file-name">Videos</span>
+                                <span class="file-status">Pending</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="stats-section" aria-labelledby="stats-title">
+        <div class="container">
+            <h2 id="stats-title" class="section-title">Digital Safety Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i data-lucide="key"></i></div>
+                    <div class="stat-number" data-target="87">0</div>
+                    <div class="stat-label">% Use Strong Passwords</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i data-lucide="shield-check"></i></div>
+                    <div class="stat-number" data-target="92">0</div>
+                    <div class="stat-label">% Have 2FA Enabled</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i data-lucide="globe"></i></div>
+                    <div class="stat-number" data-target="65">0</div>
+                    <div class="stat-label">% Check URLs Before Clicking</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i data-lucide="cloud"></i></div>
+                    <div class="stat-number" data-target="78">0</div>
+                    <div class="stat-label">% Backup Data Regularly</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section id="quiz" class="quiz-section" aria-labelledby="quiz-title">
+        <div class="container">
+            <h2 id="quiz-title" class="section-title">Test Your Knowledge</h2>
+            <div class="quiz-container glass-card">
+                <div class="quiz-progress">
+                    <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+                    <span class="quiz-question-counter" id="question-counter">1 / 5</span>
+                </div>
+                <div class="quiz-content" id="quiz-content">
+                    <div class="quiz-question" id="quiz-question"></div>
+                    <div class="quiz-options" id="quiz-options"></div>
+                    <div class="quiz-feedback" id="quiz-feedback"></div>
+                </div>
+                <button class="quiz-button" id="quiz-next-btn" aria-label="Next question">Next Question</button>
+                <div class="quiz-results" id="quiz-results">
+                    <h3>Quiz Complete!</h3>
+                    <div class="quiz-score" id="quiz-score"></div>
+                    <button class="quiz-button" id="quiz-restart-btn" aria-label="Restart quiz">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2024 Digital Guardian. All rights reserved.</p>
+            <p class="footer-tagline">Stay Safe, Stay Digital</p>
+        </div>
+    </footer>
+
+    <!-- Add Particle.js Library -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+        });
+    </script>
+    <script>
+        // Initialize particles.js with mouse following
+        document.addEventListener('DOMContentLoaded', function() {
+            const particlesInstance = particlesJS('particles-js', {
+                particles: {
+                    number: { 
+                        value: 100, 
+                        density: { 
+                            enable: true, 
+                            value_area: 800 
+                        } 
+                    },
+                    color: { value: '#000000' },
+                    shape: { type: 'circle' },
+                    opacity: { 
+                        value: 0.7, 
+                        random: true,
+                        anim: {
+                            enable: true,
+                            speed: 0.5,
+                            opacity_min: 0.2,
+                            sync: false
+                        }
+                    },
+                    size: { 
+                        value: 3, 
+                        random: true,
+                        anim: {
+                            enable: true,
+                            speed: 2,
+                            size_min: 1,
+                            sync: false
+                        }
+                    },
+                    line_linked: {
+                        enable: true,
+                        distance: 150,
+                        color: '#000000',
+                        opacity: 0.4,
+                        width: 1.5
+                    },
+                    move: {
+                        enable: true,
+                        speed: 1.5,
+                        direction: 'none',
+                        random: true,
+                        straight: false,
+                        out_mode: 'bounce',
+                        bounce: true,
+                        attract: {
+                            enable: true,
+                            rotateX: 600,
+                            rotateY: 1200
+                        }
+                    }
+                },
+                interactivity: {
+                    detect_on: 'window',
+                    events: {
+                        onhover: { 
+                            enable: true, 
+                            mode: 'grab',
+                            parallax: {
+                                enable: true,
+                                force: 60,
+                                smooth: 10
+                            }
+                        },
+                        onclick: { 
+                            enable: true, 
+                            mode: 'push',
+                            push: { particles_nb: 8 }
+                        },
+                        resize: true
+                    },
+                    modes: {
+                        grab: {
+                            distance: 200,
+                            line_linked: {
+                                opacity: 0.8
+                            }
+                        },
+                        bubble: {
+                            distance: 300,
+                            size: 20,
+                            duration: 2,
+                            opacity: 0.8,
+                            speed: 3
+                        },
+                        repulse: {
+                            distance: 150,
+                            duration: 0.4,
+                            speed: 1
+                        },
+                        push: {
+                            particles_nb: 8
+                        },
+                        remove: {
+                            particles_nb: 2
+                        },
+                        attract: {
+                            distance: 200,
+                            duration: 0.4,
+                            speed: 1
+                        }
+                    }
+                },
+                retina_detect: true
+            });
+
+            // Enhanced mouse following effect
+            let mouseX = 0;
+            let mouseY = 0;
+            let particles = null;
+
+            // Get particles instance after initialization
+            setTimeout(() => {
+                const canvas = document.querySelector('#particles-js canvas');
+                if (canvas) {
+                    const ctx = canvas.getContext('2d');
+                    
+                    // Track mouse position
+                    document.addEventListener('mousemove', (e) => {
+                        mouseX = e.clientX;
+                        mouseY = e.clientY;
+                    });
+
+                    // Make particles follow mouse with attraction
+                    if (window.pJSDom && window.pJSDom[0] && window.pJSDom[0].pJS) {
+                        const pJS = window.pJSDom[0].pJS;
+                        
+                        // Override particle movement to follow mouse
+                        const originalMove = pJS.fn.modes.moveParticles;
+                        pJS.fn.modes.moveParticles = function() {
+                            if (pJS.particles && pJS.particles.array) {
+                                pJS.particles.array.forEach(function(particle) {
+                                    const dx = mouseX - particle.x;
+                                    const dy = mouseY - particle.y;
+                                    const distance = Math.sqrt(dx * dx + dy * dy);
+                                    
+                                    // Attract particles to mouse when close
+                                    if (distance < 200 && distance > 0) {
+                                        const force = (200 - distance) / 200;
+                                        particle.vx += (dx / distance) * force * 0.05;
+                                        particle.vy += (dy / distance) * force * 0.05;
+                                    }
+                                });
+                            }
+                            originalMove.call(this);
+                        };
+                    }
+                }
+            }, 1000);
+
+            // Animate checkmark
+            const check = document.querySelector('.check-animation');
+            if (check) {
+                setTimeout(function() {
+                    check.style.transition = 'stroke-dashoffset 1s ease-in-out';
+                    check.style.strokeDashoffset = '0';
+                }, 500);
+            }
+        });
+    </script>
+</body>
+</html>

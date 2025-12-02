@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Safety Scanner | Digital Safety</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body class="page-link-scan">
+  <div class="intro-overlay is-hidden" id="intro-overlay" aria-label="Digital Safety intro" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-mark">DS</div>
+      <div class="intro-name">Digital Safety</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">DS</span>
+        <span class="brand-text">Digital Safety</span>
+      </div>
+      <nav class="nav nav-pages">
+        <a href="index.html" data-nav-link><i class="bx bx-layout"></i>Overview</a>
+        <a href="checkup.html" data-nav-link><i class="bx bx-shield-quarter"></i>Checkup</a>
+        <a href="link-scan.html" data-nav-link class="is-active"><i class="bx bx-link-alt"></i>Link scan</a>
+        <a href="guides.html" data-nav-link><i class="bx bx-book-open"></i>Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell-main">
+    <section class="hero hero-centered" aria-labelledby="hero-title">
+      <div class="container hero-center-inner">
+        <h1 id="hero-title">Heuristic link safety scanner</h1>
+        <p class="hero-subtitle">Paste a link and get a local-only heuristic assessment of common phishing signals.</p>
+      </div>
+      <div class="hero-icon-cloud" aria-hidden="true">
+        <i class="bx bx-link-alt hero-icon"></i>
+        <i class="bx bx-unlink hero-icon"></i>
+        <i class="bx bx-world hero-icon"></i>
+        <i class="bx bx-low-vision hero-icon"></i>
+      </div>
+    </section>
+
+    <section class="shell-grid" aria-label="Link safety workspace">
+      <div class="container shell-grid-inner">
+        <article class="shell-card shell-card-scan" aria-labelledby="link-scan-title">
+          <header class="shell-card-header">
+            <h2 id="link-scan-title" class="shell-card-title">Scan a single link</h2>
+            <p class="shell-card-sub">All analysis happens in your browser. The URL is never sent anywhere.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-split">
+            <div class="link-scan-input">
+              <label for="url-input">Paste a link you're unsure about.</label>
+              <div class="link-input-row">
+                <input id="url-input" class="url-input" type="text" placeholder="https://example.com/security-login" autocomplete="off" />
+                <button type="button" class="btn primary" id="run-url-scan">Scan</button>
+              </div>
+              <p class="summary-text">Try links from emails, messages, or QR codes you would normally hesitate to trust.</p>
+            </div>
+            <aside class="link-scan-result" aria-live="polite" aria-atomic="true">
+              <h3 class="summary-title" id="url-risk-label">No URL scanned yet</h3>
+              <p class="summary-text" id="url-risk-text">You'll see a summary of potential red flags once you run a scan.</p>
+              <ul class="summary-tips" id="url-risk-issues"></ul>
+            </aside>
+          </div>
+        </article>
+
+        <article class="shell-card shell-card-guides" aria-labelledby="how-it-works-title">
+          <header class="shell-card-header">
+            <h2 id="how-it-works-title" class="shell-card-title">How this scanner works</h2>
+            <p class="shell-card-sub">It does not replace dedicated security tooling, but it makes URL structure more visible.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-cols">
+            <div class="guide-column">
+              <h3>Signals it looks for</h3>
+              <ul class="mini-list">
+                <li>Protocol (HTTP vs HTTPS or other schemes).</li>
+                <li>Raw IP addresses instead of readable domains.</li>
+                <li>Use of "@" to hide the real destination domain.</li>
+                <li>Punycode domains (<code>xn--</code>) that can mimic brands.</li>
+                <li>Unusually long URLs and non-standard ports.</li>
+                <li>Many nested subdomains that try to look like trusted sites.</li>
+                <li>Sensitive keywords like <code>login</code>, <code>verify</code>, or <code>wallet</code> in the path.</li>
+              </ul>
+            </div>
+            <div class="guide-column">
+              <h3>How to use it in practice</h3>
+              <ul class="habit-list">
+                <li>Use the scanner as a teaching aid when training less technical users.</li>
+                <li>Compare links from real services with impersonation attempts side by side.</li>
+                <li>Turn suspicious URLs into safer bookmarks by hand-typing and saving the correct domain.</li>
+                <li>Document patterns you observe and fold them into your team's internal playbooks.</li>
+              </ul>
+              <img
+                class="card-media card-media--small"
+                src="https://images.pexels.com/photos/5380643/pexels-photo-5380643.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Close-up of a browser window with a highlighted URL bar"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

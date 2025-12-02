@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guides & Habits | Digital Safety</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body class="page-guides">
+  <div class="intro-overlay is-hidden" id="intro-overlay" aria-label="Digital Safety intro" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-mark">DS</div>
+      <div class="intro-name">Digital Safety</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">DS</span>
+        <span class="brand-text">Digital Safety</span>
+      </div>
+      <nav class="nav nav-pages">
+        <a href="index.html" data-nav-link><i class="bx bx-layout"></i>Overview</a>
+        <a href="checkup.html" data-nav-link><i class="bx bx-shield-quarter"></i>Checkup</a>
+        <a href="link-scan.html" data-nav-link><i class="bx bx-link-alt"></i>Link scan</a>
+        <a href="guides.html" data-nav-link class="is-active"><i class="bx bx-book-open"></i>Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell-main">
+    <section class="hero hero-centered" aria-labelledby="hero-title">
+      <div class="container hero-center-inner">
+        <h1 id="hero-title">Smart use of technology with digital safety</h1>
+        <p class="hero-subtitle">A short field guide for calm, deliberate use of connected devices.</p>
+      </div>
+      <div class="hero-icon-cloud" aria-hidden="true">
+        <i class="bx bx-book hero-icon"></i>
+        <i class="bx bx-brain hero-icon"></i>
+        <i class="bx bx-bulb hero-icon"></i>
+        <i class="bx bx-time-five hero-icon"></i>
+      </div>
+    </section>
+
+    <section class="shell-grid" aria-label="Guides and habits">
+      <div class="container shell-grid-inner">
+        <article class="shell-card shell-card-guides" aria-labelledby="pillars-title">
+          <header class="shell-card-header">
+            <h2 id="pillars-title" class="shell-card-title">Three pillars</h2>
+            <p class="shell-card-sub">Most day-to-day decisions fall under one of these pillars.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-cols">
+            <div class="guide-column">
+              <h3>1. Control your surfaces</h3>
+              <p class="summary-text">Every account, app, or device you own becomes another surface that can be attacked, abused, or simply forgotten. Reducing unnecessary surfaces gives you fewer things to track and patch.</p>
+              <ul class="mini-list">
+                <li>Uninstall tools you have not used in months on both desktop and mobile.</li>
+                <li>Close legacy accounts after exporting important data or receipts.</li>
+                <li>Segment work and personal accounts so a single compromise has limited reach.</li>
+              </ul>
+            </div>
+            <div class="guide-column">
+              <h3>2. Harden your keys</h3>
+              <p class="summary-text">Email, password manager, and cloud storage often act as master keys. If those are weak, everything behind them becomes reachable.</p>
+              <ul class="habit-list">
+                <li>Use a password manager to generate and store unique passwords.</li>
+                <li>Turn on two-factor authentication for email, banking, and social platforms.</li>
+                <li>Review recovery options so account reset flows actually reach you.</li>
+              </ul>
+              <img
+                class="card-media card-media--small"
+                src="https://images.pexels.com/photos/5380595/pexels-photo-5380595.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Hands holding a phone with a two-factor authentication prompt"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </article>
+
+        <article class="shell-card shell-card-guides" aria-labelledby="attention-title">
+          <header class="shell-card-header">
+            <h2 id="attention-title" class="shell-card-title">Designing your attention</h2>
+            <p class="shell-card-sub">Digital safety also includes psychological safety: how technology uses your time and focus.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-cols">
+            <div class="guide-column">
+              <h3>Signals and interruptions</h3>
+              <p class="summary-text">Every notification competes with the work you chose to do. Most are not worth it.</p>
+              <ul class="mini-list">
+                <li>Silence notifications that are informational instead of actionable.</li>
+                <li>Use "focus" or "do not disturb" modes during deep work blocks.</li>
+                <li>Batch messaging apps into scheduled check-in windows.</li>
+              </ul>
+            </div>
+            <div class="guide-column">
+              <h3>Spaces and rituals</h3>
+              <p class="summary-text">A calm space makes it easier to detect when something is off&mdash;a strange login prompt, an unusual link, or an unexpected permission request.</p>
+              <ul class="habit-list">
+                <li>Keep at least one device-free zone in your physical environment.</li>
+                <li>Create a weekly 10-minute "digital review" slot for updates and backups.</li>
+                <li>Store security notes and recovery info in one well-protected location.</li>
+              </ul>
+              <img
+                class="card-media card-media--small"
+                src="https://images.pexels.com/photos/5554531/pexels-photo-5554531.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Person writing notes near a laptop in a calm workspace"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Safety | Smart Use of Technology</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body class="page-overview">
+  <div class="intro-overlay" id="intro-overlay" aria-label="Digital Safety intro" aria-hidden="false">
+    <div class="intro-inner">
+      <div class="intro-mark">DS</div>
+      <div class="intro-name">Digital Safety</div>
+    </div>
+    <div class="intro-icon-cloud" aria-hidden="true">
+      <i class="bx bx-shield-alt-2 intro-icon"></i>
+      <i class="bx bx-lock-alt intro-icon"></i>
+      <i class="bx bx-network-chart intro-icon"></i>
+      <i class="bx bx-bell-off intro-icon"></i>
+      <i class="bx bx-brain intro-icon"></i>
+      <i class="bx bx-bulb intro-icon"></i>
+      <i class="bx bx-time-five intro-icon"></i>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">DS</span>
+        <span class="brand-text">Digital Safety</span>
+      </div>
+      <nav class="nav nav-pages">
+        <a href="index.html" data-nav-link class="is-active"><i class="bx bx-layout"></i>Overview</a>
+        <a href="checkup.html" data-nav-link><i class="bx bx-shield-quarter"></i>Checkup</a>
+        <a href="link-scan.html" data-nav-link><i class="bx bx-link-alt"></i>Link scan</a>
+        <a href="guides.html" data-nav-link><i class="bx bx-book-open"></i>Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell-main">
+    <section class="hero hero-centered" aria-labelledby="hero-title">
+      <div class="container hero-center-inner">
+        <h1 id="hero-title">Smart technology. Safe digital life.</h1>
+        <p class="hero-subtitle">One compact workspace for your digital safety posture.</p>
+        <div class="hero-actions">
+          <button class="btn primary btn-text-black" data-scroll-target="#checkup"><i class="bx bx-shield"></i>Start safety check</button>
+          <button class="btn ghost" data-scroll-target="#link-scan"><i class="bx bx-link-external"></i>Scan a link</button>
+        </div>
+        <img
+          class="card-media card-media--small"
+          src="https://images.pexels.com/photos/5380605/pexels-photo-5380605.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          alt="Person working at a laptop with phone and notebook on a dark desk"
+          loading="lazy"
+        />
+      </div>
+      <div class="hero-icon-cloud" aria-hidden="true">
+        <i class="bx bx-shield-alt-2 hero-icon"></i>
+        <i class="bx bx-lock-alt hero-icon"></i>
+        <i class="bx bx-network-chart hero-icon"></i>
+        <i class="bx bx-bell-off hero-icon"></i>
+      </div>
+    </section>
+
+    <section class="shell-grid" aria-label="Digital safety workspace">
+      <div class="container shell-grid-inner">
+        <article class="shell-card shell-card-metrics" aria-label="Today's risk snapshot">
+          <header class="shell-card-header">
+            <h2 class="shell-card-title">Today's risk snapshot</h2>
+            <p class="shell-card-sub">Driven by your answers on this device only.</p>
+          </header>
+          <ul class="risk-list">
+            <li>
+              <span class="risk-label">Devices patched</span>
+              <span class="risk-value" data-metric="patched">--</span>
+            </li>
+            <li>
+              <span class="risk-label">Accounts protected</span>
+              <span class="risk-value" data-metric="accounts">--</span>
+            </li>
+            <li>
+              <span class="risk-label">Public exposures</span>
+              <span class="risk-value" data-metric="exposed">--</span>
+            </li>
+          </ul>
+          <p class="panel-note">Update this snapshot by running the checkup or link scan below.</p>
+        </article>
+
+        <article id="checkup" class="shell-card shell-card-checkup" aria-labelledby="checkup-title">
+          <header class="shell-card-header">
+            <h2 id="checkup-title" class="shell-card-title">3-question digital safety checkup</h2>
+            <p class="shell-card-sub">Fast posture review for devices, accounts, and attention.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-split">
+            <form class="checkup" aria-label="Digital safety checkup">
+              <div class="checkup-item">
+                <label for="q1">Are your main devices set to auto-install security updates?</label>
+                <div class="checkup-options">
+                  <button type="button" class="chip" data-question="q1" data-value="yes">Yes</button>
+                  <button type="button" class="chip" data-question="q1" data-value="no">No</button>
+                </div>
+              </div>
+
+              <div class="checkup-item">
+                <label for="q2">Do you use a password manager for your important accounts?</label>
+                <div class="checkup-options">
+                  <button type="button" class="chip" data-question="q2" data-value="yes">Yes</button>
+                  <button type="button" class="chip" data-question="q2" data-value="no">No</button>
+                </div>
+              </div>
+
+              <div class="checkup-item">
+                <label for="q3">Are social and messaging notifications filtered to what you truly need?</label>
+                <div class="checkup-options">
+                  <button type="button" class="chip" data-question="q3" data-value="yes">Yes</button>
+                  <button type="button" class="chip" data-question="q3" data-value="no">No</button>
+                </div>
+              </div>
+
+              <button type="button" class="btn primary" id="generate-summary">Generate local summary</button>
+            </form>
+
+            <aside class="summary" aria-live="polite" aria-atomic="true">
+              <h3 class="summary-title">Your current posture</h3>
+              <p class="summary-text" id="summary-text">Answer the questions to see a quick digital safety snapshot.</p>
+              <ul class="summary-tips" id="summary-tips"></ul>
+            </aside>
+          </div>
+        </article>
+
+        <article id="link-scan" class="shell-card shell-card-scan" aria-labelledby="link-scan-title">
+          <header class="shell-card-header">
+            <h2 id="link-scan-title" class="shell-card-title">Link safety quick scan</h2>
+            <p class="shell-card-sub">Analyze a URL locally for common phishing and unsafe patterns.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-split">
+            <div class="link-scan-input">
+              <label for="url-input">Paste a link you're unsure about.</label>
+              <div class="link-input-row">
+                <input id="url-input" class="url-input" type="text" placeholder="https://example.com/security-login" autocomplete="off" />
+                <button type="button" class="btn primary" id="run-url-scan">Scan</button>
+              </div>
+            </div>
+            <aside class="link-scan-result" aria-live="polite" aria-atomic="true">
+              <h3 class="summary-title" id="url-risk-label">No URL scanned yet</h3>
+              <p class="summary-text" id="url-risk-text">The scan runs in your browser only and never sends the link anywhere.</p>
+              <ul class="summary-tips" id="url-risk-issues"></ul>
+            </aside>
+          </div>
+        </article>
+
+        <article id="principles" class="shell-card shell-card-guides" aria-labelledby="principles-title">
+          <header class="shell-card-header">
+            <h2 id="principles-title" class="shell-card-title">Guides and habits</h2>
+            <p class="shell-card-sub">Three pillars and a few repeatable actions.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-cols" id="habits">
+            <div class="guide-column">
+              <h3>Three pillars</h3>
+              <ul class="mini-list">
+                <li><strong>Control your surfaces</strong> &mdash; fewer apps, fewer accounts, fewer leaks.</li>
+                <li><strong>Harden your keys</strong> &mdash; password manager and two-factor for critical accounts.</li>
+                <li><strong>Design your attention</strong> &mdash; intentional notifications and device-free zones.</li>
+              </ul>
+            </div>
+            <div class="guide-column">
+              <h3>Daily / weekly</h3>
+              <ul class="habit-list">
+                <li>Glance at new login alerts before dismissing.</li>
+                <li>Lock devices whenever you step away.</li>
+                <li>Update apps and system software weekly.</li>
+                <li>Review app permissions and back up key files.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Device & Account Checkup | Digital Safety</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body class="page-checkup">
+  <div class="intro-overlay is-hidden" id="intro-overlay" aria-label="Digital Safety intro" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-mark">DS</div>
+      <div class="intro-name">Digital Safety</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">DS</span>
+        <span class="brand-text">Digital Safety</span>
+      </div>
+      <nav class="nav nav-pages">
+        <a href="index.html" data-nav-link><i class="bx bx-layout"></i>Overview</a>
+        <a href="checkup.html" data-nav-link class="is-active"><i class="bx bx-shield-quarter"></i>Checkup</a>
+        <a href="link-scan.html" data-nav-link><i class="bx bx-link-alt"></i>Link scan</a>
+        <a href="guides.html" data-nav-link><i class="bx bx-book-open"></i>Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell-main">
+    <section class="hero hero-centered" aria-labelledby="hero-title">
+      <div class="container hero-center-inner">
+        <h1 id="hero-title">Device & account safety checkup</h1>
+        <p class="hero-subtitle">Answer three focused questions to understand how exposed your core setup is.</p>
+      </div>
+      <div class="hero-icon-cloud" aria-hidden="true">
+        <i class="bx bx-laptop hero-icon"></i>
+        <i class="bx bx-mobile-alt hero-icon"></i>
+        <i class="bx bx-key hero-icon"></i>
+        <i class="bx bx-bell-off hero-icon"></i>
+      </div>
+    </section>
+
+    <section class="shell-grid" aria-label="Digital safety checkup workspace">
+      <div class="container shell-grid-inner">
+        <article class="shell-card shell-card-metrics" aria-label="Today's risk snapshot">
+          <header class="shell-card-header">
+            <h2 class="shell-card-title">Today's risk snapshot</h2>
+            <p class="shell-card-sub">This snapshot is generated locally from your answers on this device.</p>
+          </header>
+          <ul class="risk-list">
+            <li>
+              <span class="risk-label">Devices patched</span>
+              <span class="risk-value" data-metric="patched">--</span>
+            </li>
+            <li>
+              <span class="risk-label">Accounts protected</span>
+              <span class="risk-value" data-metric="accounts">--</span>
+            </li>
+            <li>
+              <span class="risk-label">Public exposures</span>
+              <span class="risk-value" data-metric="exposed">--</span>
+            </li>
+          </ul>
+          <p class="panel-note">Nothing is sent anywhere. Refreshing the page clears this view.</p>
+        </article>
+
+        <article class="shell-card shell-card-checkup" aria-labelledby="checkup-title">
+          <header class="shell-card-header">
+            <h2 id="checkup-title" class="shell-card-title">3-question posture check</h2>
+            <p class="shell-card-sub">Focus on devices, accounts, and signal-to-noise in your attention.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-split">
+            <form class="checkup" aria-label="Digital safety checkup">
+              <div class="checkup-item">
+                <label for="q1">Are your main devices set to auto-install security updates?</label>
+                <div class="checkup-options">
+                  <button type="button" class="chip" data-question="q1" data-value="yes">Yes</button>
+                  <button type="button" class="chip" data-question="q1" data-value="no">No</button>
+                </div>
+              </div>
+
+              <div class="checkup-item">
+                <label for="q2">Do you use a password manager for your important accounts?</label>
+                <div class="checkup-options">
+                  <button type="button" class="chip" data-question="q2" data-value="yes">Yes</button>
+                  <button type="button" class="chip" data-question="q2" data-value="no">No</button>
+                </div>
+              </div>
+
+              <div class="checkup-item">
+                <label for="q3">Are social and messaging notifications filtered to what you truly need?</label>
+                <div class="checkup-options">
+                  <button type="button" class="chip" data-question="q3" data-value="yes">Yes</button>
+                  <button type="button" class="chip" data-question="q3" data-value="no">No</button>
+                </div>
+              </div>
+
+              <button type="button" class="btn primary" id="generate-summary">Generate local summary</button>
+            </form>
+
+            <aside class="summary" aria-live="polite" aria-atomic="true">
+              <h3 class="summary-title">Your current posture</h3>
+              <p class="summary-text" id="summary-text">Answer the questions to see a quick digital safety snapshot.</p>
+              <ul class="summary-tips" id="summary-tips"></ul>
+            </aside>
+          </div>
+        </article>
+
+        <article class="shell-card shell-card-guides" aria-labelledby="deep-dive-title">
+          <header class="shell-card-header">
+            <h2 id="deep-dive-title" class="shell-card-title">Deep dive: why these three levers?</h2>
+            <p class="shell-card-sub">We focus on posture, not perfection. These levers close the biggest gaps with the smallest effort.</p>
+          </header>
+          <div class="shell-card-body shell-card-body-cols">
+            <div class="guide-column">
+              <h3>Devices patched</h3>
+              <p class="summary-text">Unpatched systems are the entry point for a large class of commodity attacks. Turning on automatic security updates means you quietly receive fixes for known issues without tracking each one manually.</p>
+              <ul class="mini-list">
+                <li>Enable automatic updates for your operating system and browser.</li>
+                <li>Remove unused software that no longer receives security fixes.</li>
+                <li>Restart devices at least once a week to apply pending patches.</li>
+              </ul>
+            </div>
+            <div class="guide-column">
+              <h3>Accounts & attention</h3>
+              <p class="summary-text">A few accounts unlock almost everything you care about: email, password manager, cloud storage, and sometimes social. Protecting those accounts and reducing notification noise drops your risk while protecting your focus.</p>
+              <ul class="habit-list">
+                <li>Use a password manager with unique passwords for critical accounts.</li>
+                <li>Turn on two-factor authentication wherever possible.</li>
+                <li>Mute non-essential notifications for a trial week and keep only what you miss.</li>
+              </ul>
+              <img
+                class="card-media card-media--small"
+                src="https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Person using a laptop with a security dashboard on screen"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
